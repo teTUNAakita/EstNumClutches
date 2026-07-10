@@ -230,7 +230,7 @@ p2 <- ggplot(results, aes(
   ) +
   coord_cartesian(ylim = c(0, y_max)) +
   labs(
-    x = "Sample size",
+    x = "Sample size of YOY per maternal sibling group",
     y = "Estimated number of clutches"
   ) +
   theme_bw(base_size = 12) +
@@ -242,7 +242,7 @@ p2 <- ggplot(results, aes(
 
 # Combine panels into a single figure
 p_all <- p1 / p2 +
-  plot_layout(heights = c(1, 1.4))
+  plot_layout(heights = c(2.2, 1.4))
 
 # Save the figure
 ggsave("result.pdf", p_all, width = 8, height = 5)
